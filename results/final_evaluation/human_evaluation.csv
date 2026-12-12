@@ -1,0 +1,733 @@
+review_id,dialogue,prediction,faithfulness,coverage,speaker_attribution,conciseness,notes
+1,"#Person1#: You're all set now?
+#Person2#: Oh, thank you so much.
+#Person1#: Really, it was nothing.
+#Person2#: I really appreciated it.
+#Person1#: I was happy to help.
+#Person2#: It was so kind of you.
+#Person1#: Don't mention it.
+#Person2#: You're a real friend in need.",#Person1# thanks #Person2# for helping #Person2#.,,,,,
+2,"#Person1#: Who stands out in your mind as a man or woman of sound character?
+#Person2#: If I think of famous people, I think of Abraham Lincoln.
+#Person1#: He's the US president, who walked five miles just to give a lady her change, isn't he?
+#Person2#: That's the one. He also was famous for never giving up on his goals.
+#Person1#: That's right. He ran for office quite a few times before he was finally elected.
+#Person2#: And I also admire him for his courage in fighting for equal rights.
+#Person1#: He had great vision, didn't he?
+#Person2#: And humility. I would have liked to meet him personally.",Who stands out in your mind as a man or woman of sound character?,,,,,
+3,"#Person1#: Oh dear, my weight has gone up again.
+#Person2#: I am not surprised, you eat too much.
+#Person1#: And I suppose sitting at the desk all day at the office doesn't help.
+#Person2#: No, I wouldn't think so.
+#Person1#: I do wish I could lose weight.
+#Person2#: Well, why don't you go on a diet?
+#Person1#: I've tried diets before but they've never worked.
+#Person2#: Perhaps you should exercise more. Why don't you go to an exercise class.
+#Person1#: Yes, maybe I should.",#Person1#'s weight has gone up again. #Person2# asks #Person1# to go on a diet.,,,,,
+4,"#Person1#: Good morning. Please come into my office.
+#Person2#: Good morning. Thank you.
+#Person1#: I see that you have some impressive writing experience.
+#Person2#: Yes. I have written for several top newspapers in the country. I'm also in the process of writing my first novel.
+#Person1#: Wonderful. I'd like to know why you're interested in this position at our paper.",#Person1# asks #Person2# to come into #Person2#'s office.,,,,,
+5,"#Person1#: Excuse me.
+#Person2#: Yes?
+#Person1#: Can you tell me the way to the Peak Tram, please?
+#Person2#: Certainly. Go along Queen's Road...
+#Person1#: Along Queen's Road...
+#Person2#: Yes, and turn right at the Hilton Hotel.
+#Person1#: Right at the Hilton.
+#Person2#: Then go up Garden Road, past the Cathedral.
+#Person1#: The Cathedral?
+#Person2#: Yes. Then cross the road at the next traffic lights. The Peak Tram is straight ahead. You can't miss it.
+#Person1#: That's very kind of you. Thank you. Er... have you got a pencil?
+#Person2#: Yes. Why?
+#Person1#: Can you repeat all that? I think I'd better write it down.",#Person1#: Thank you.,,,,,
+6,"#Person1#: Linda, I can't find my cellphone anywhere in this hotel room! Could you call it?
+#Person2#: OK, I'm calling it.
+#Person1#: I don't hear anything. I think the batteries dead.
+#Person2#: Oh, no? How are you going to find it? We have to leave for the wedding in 15 minutes.
+#Person1#: Well, maybe I won't take my cellphone to the wedding. Do I need it?
+#Person2#: Yes, you need it. My sister might call you to tell us how the kids are doing. Maybe it's in the car.
+#Person1#: I remember where it is. I left it in the bakery where we ate breakfast.
+#Person2#: OK, well, I need to call my sister to tell her you lost your phone. Then I'll call the bakery. If the bakery is still open, maybe we can pick it up before we go to the wedding. Please keep your phone in your pocket next time.",Linda tells #Person1# she can't find her cellphone anywhere in the hotel room. #Person2# asks Linda to call her sister to tell her how the kids are doing. #Person1# will call the bakery if the bakery is still open.,,,,,
+7,"#Person1#: You're all set now?
+#Person2#: Oh, thank you so much.
+#Person1#: Really, it was nothing.
+#Person2#: I really appreciated it.
+#Person1#: I was happy to help.
+#Person2#: It was so kind of you.
+#Person1#: Don't mention it.
+#Person2#: You're a real friend in need.",#Person1#: Thank you so much. #Person2#: Thank you so much. #Person3#: Thank you so much. #Person4#: Thank you so much. #Person3#: Thank you so much. #Person4#: Thank you so much.,,,,,
+8,"#Person1#: You're all set now?
+#Person2#: Oh, thank you so much.
+#Person1#: Really, it was nothing.
+#Person2#: I really appreciated it.
+#Person1#: I was happy to help.
+#Person2#: It was so kind of you.
+#Person1#: Don't mention it.
+#Person2#: You're a real friend in need.",#Person1# thanks #Person2# for helping #Person2#.,,,,,
+9,"#Person1#: Excuse me, I'm lost. Can you show me where I am in this map?
+#Person2#: Er, let me see. Oh, look, you're right here. Pretty close to the Olympic Park.
+#Person1#: That's great! It's not my day. I just have very bad sense of direction.
+#Person2#: Is this your first time here? Where are you going?
+#Person1#: I am supposed to go to Liu Ichang.
+#Person2#: Oh, there are many Chinese antique stores. They get paintings, too. Do you get interested in them?
+#Person1#: Yes. Yes. Can you tell me how to get there?
+#Person2#: Wow, it is quite far away from here. I'm afraid you're gonna have to take Bus No. 713.",#Person1#: I'm afraid you're going to have to take a bus to Liu Ichang.,,,,,
+10,"#Person1#: I'll be checking out of the hotel in about 40 minutes.
+#Person2#: Forty minutes or 40 seconds, ma'am, it doesn't matter, I'm ready for you.
+#Person1#: Great! As you know, however, the day in New York has hardly begun.
+#Person2#: There's nothing like getting an early start, ma'am.
+#Person1#: What can I do with my baggage while I visit a few more tourist spots?
+#Person2#: You can leave your baggage in our storage space, with a deposit.
+#Person1#: Isn't my baggage enough of a deposit?
+#Person2#: I wish it was, but it isn't. They will still want a credit card.
+#Person1#: It's always something, isn't it? Let me think about this for a second.
+#Person2#: Don't forget that you have very little time, ma'am, before you have to check out.","#Person1#: I'll be checking out of the hotel in about 40 minutes or 40 seconds, ma'am, it doesn't matter, ma'am, it doesn't matter, I'm ready for you.",,,,,
+11,"#Person1#: Tyler residence.
+#Person2#: Is this Naomi?
+#Person1#: No, this is her sister, Nancy.
+#Person2#: You sure sound like Naomi.
+#Person1#: Oh. Can I take a message?
+#Person2#: Sure. Please tell her that Andy called.
+#Person1#: Okay. I'll give her the message.
+#Person2#: Thanks.
+#Person1#: Bye.",#Person1# asks Naomi to take a message and tells #Person2# that Andy called.,,,,,
+12,"#Person1#: I am happy I started carrying the credit card that the bank gave us.
+#Person2#: Why is that, Kate? Did you use it to buy something?
+#Person1#: I surely did. On my way home I stopped at the store to buy some beef for dinner because I didn't have any cash with me.
+#Person2#: And they permitted you to pay with the card?
+#Person1#: Yes. They didn't even ask me to give the ID.
+#Person2#: You have to be careful. If you lose them and someone finds them, the bank will charge you for what you buy.
+#Person1#: How much has the bank allowed us to spend with the card?
+#Person2#: Fifteen hundred dollars. The bank encourages us to use the card, but they will also require us to pay them back.
+#Person1#: You are right, Henry. I'll remember that. But the card surely makes it easy to spend money.",#Person1# tells #Person2# that Kate used the credit card to buy beef for dinner because she didn't have any cash with her. #Person2# tells #Person1# that the bank encourages #Person1# to use the card but they will require #Person1# to pay them back.,,,,,
+13,"#Person1#: Good morning, thanks for coming. Shall we begin? Why do you want to be a music teacher?
+#Person2#: Because I've been always loving music since I was young. And I hope I could have a job that suits my interest.
+#Person1#: Do you have a degree in related fields?
+#Person2#: Yes, I have a bachelor and a master degree in music and art.
+#Person1#: Oh, that's very impressive. What kind of music do you like listening to?
+#Person2#: I like many kinds of music. Sometimes I listen to the music that has fast beat and is lively, like dance music. You know, I go to a disco almost every week. Sometimes it's too loud though. And I love classical music the most. I find it very relaxing. I often listen to Mozart or Bach in the evening after a hard day at work.
+#Person1#: How do you know about classical music?
+#Person1#: Actually, I specialized in classical music for my master study. Classical music is supposed to be good for you brain. Researches suggest that it makes your brain more active. Students who listen to classical music while studying perform better. That's true. There's clear evidence that people who listen to lively music are lively people. Music can influence a person's feeling and character.
+#Person2#: Good, I am pretty satisfied with your background. Do you think students should listen to more classical music than others and why?
+#Person1#: Yes. Sometimes students can be stressful. Listening to classical music is helpful in reducing stress. That's why I listen to it in the evenings. I usually play it as background music while I'm cooking or doing other housework.
+#Person2#: Okay, I think I've known enough of you. The interview is over.
+#Person1#: Thank you for your time.
+#Person2#: Oh, by the way. I think I may want to listen to some classical music. Do you have any suggestions?
+#Person1#: You can find plenty of recording on the internet. You can search and listen to different classical music and see which interests you the most. You can also buy them very cheaply online if you like them.
+#Person2#: That's a good idea. I'll try it.",#Person2# wants to be a music teacher because she's always loving music since she was young. #Person1# has a bachelor and a master degree in music and art. #Person2# likes classical music the most.,,,,,
+14,"#Person1#: What did you do last weekend, Bob? Stayed at home again?
+#Person2#: No, I visited a friend, then I went to a dance party.
+#Person1#: Did you enjoy the dance?
+#Person2#: No, I didn't. There were too many people. And what about you and?
+#Person1#: I watch TV on Saturday morning and went shopping in the afternoon. I played tennis on Sunday.
+#Person2#: Ah, did you win?
+#Person1#: Yes, I did.
+#Person2#: Great. Can I have a game with you sometime this weekend?
+#Person1#: Sure.",Bob went to a dance party and watched TV on Saturday morning and went shopping in the afternoon. Bob played tennis on Sunday and has a game with #Person1#.,,,,,
+15,"#Person1#: Linda, I can't find my cellphone anywhere in this hotel room! Could you call it?
+#Person2#: OK, I'm calling it.
+#Person1#: I don't hear anything. I think the batteries dead.
+#Person2#: Oh, no? How are you going to find it? We have to leave for the wedding in 15 minutes.
+#Person1#: Well, maybe I won't take my cellphone to the wedding. Do I need it?
+#Person2#: Yes, you need it. My sister might call you to tell us how the kids are doing. Maybe it's in the car.
+#Person1#: I remember where it is. I left it in the bakery where we ate breakfast.
+#Person2#: OK, well, I need to call my sister to tell her you lost your phone. Then I'll call the bakery. If the bakery is still open, maybe we can pick it up before we go to the wedding. Please keep your phone in your pocket next time.",Linda can't find her cellphone anywhere in the hotel room. #Person1# tells #Person2# how the kids are doing. #Person2# calls her sister to tell her how the kids are doing. #Person1# will call the bakery to pick it up before they go to the wedding.,,,,,
+16,"#Person1#: Have you ever been invited to a Chinese feast?
+#Person2#: Sure. Beijingers are distinguished for their warmth and hospitality.
+#Person1#: As far as you could see, is dining at a Chinese table a distinct experience? To what extent does it differ from that in your homeland?
+#Person2#: To begin with, I have to use chopsticks.
+#Person1#: But you look quite proficient in using them now.
+#Person2#: Certainly. After all, I've been here for two years. It's not much uphill work for a foreigner to get used to Chinese dinner utensils. Though, I do feel hazy about how to behave appropriately at a Chinese table.
+#Person1#: Yes, table etiquette. There are a multitude of rules that foreigners might never know until they were told. Some practices even appear somewhat awkward or rude to Westerners, while they are the norm in China. Hey! Your chopsticks, old silly! You should never stab your chopsticks into the rice bowl!
+#Person2#: Anything wrong with that?
+#Person1#: Maybe you should have placed them horizontally over your bowl or plate. They resemble two incense sticks used at sacrifices for the death. It's very inauspicious, and might enrage all present.
+#Person2#: Oh, sorry! There's a long story even with a mere pair of sticks.",#Person2# has been invited to a Chinese feast. #Person1# tells #Person2# that #Person2# has to use chopsticks. #Person2# feels hazy about how to behave appropriately at a Chinese table. #Person1# suggests placing chopsticks horizontally over #Person2#'s bowl or plate.,,,,,
+17,"#Person1#: I am happy I started carrying the credit card that the bank gave us.
+#Person2#: Why is that, Kate? Did you use it to buy something?
+#Person1#: I surely did. On my way home I stopped at the store to buy some beef for dinner because I didn't have any cash with me.
+#Person2#: And they permitted you to pay with the card?
+#Person1#: Yes. They didn't even ask me to give the ID.
+#Person2#: You have to be careful. If you lose them and someone finds them, the bank will charge you for what you buy.
+#Person1#: How much has the bank allowed us to spend with the card?
+#Person2#: Fifteen hundred dollars. The bank encourages us to use the card, but they will also require us to pay them back.
+#Person1#: You are right, Henry. I'll remember that. But the card surely makes it easy to spend money.","#Person1# started carrying the credit card that the bank gave them. #Person2# tells #Person1# that the bank encourages #Person1# to use the card, but they will also require #Person1# to pay them back.",,,,,
+18,"#Person1#: What's wrong with you, Mr. Polly?
+#Person2#: What's wrong? I want a break from this horrible job.
+#Person1#: Then, buy a bottle of soft drink.
+#Person2#: Would you like to buy a bottle for me in the shop?
+#Person1#: It's a problem, because my boss is in that shop now.
+#Person2#: Ok, I will go there myself.
+#Person1#: Sorry, Mr. Polly.
+#Person2#: It doesn't matter. Oh, God, I have only four dollars in my wallet. Is that possible for me to buy one?
+#Person1#: Have a try.",Mr. Polly wants to buy a bottle of soft drink for Mr. Polly. Mr. Polly has only four dollars in his wallet.,,,,,
+19,"#Person1#: What did you do last weekend, Bob? Stayed at home again?
+#Person2#: No, I visited a friend, then I went to a dance party.
+#Person1#: Did you enjoy the dance?
+#Person2#: No, I didn't. There were too many people. And what about you and?
+#Person1#: I watch TV on Saturday morning and went shopping in the afternoon. I played tennis on Sunday.
+#Person2#: Ah, did you win?
+#Person1#: Yes, I did.
+#Person2#: Great. Can I have a game with you sometime this weekend?
+#Person1#: Sure.",Bob tells #Person1# he went to a dance party and went to a dance party. #Person1# won and will have a game this weekend.,,,,,
+20,"#Person1#: Who stands out in your mind as a man or woman of sound character?
+#Person2#: If I think of famous people, I think of Abraham Lincoln.
+#Person1#: He's the US president, who walked five miles just to give a lady her change, isn't he?
+#Person2#: That's the one. He also was famous for never giving up on his goals.
+#Person1#: That's right. He ran for office quite a few times before he was finally elected.
+#Person2#: And I also admire him for his courage in fighting for equal rights.
+#Person1#: He had great vision, didn't he?
+#Person2#: And humility. I would have liked to meet him personally.",#Person2# tells #Person1# that Abraham Lincoln is the US president. #Person1# admires Abraham Lincoln for his courage in fighting for equal rights.,,,,,
+21,"#Person1#: Tyler residence.
+#Person2#: Is this Naomi?
+#Person1#: No, this is her sister, Nancy.
+#Person2#: You sure sound like Naomi.
+#Person1#: Oh. Can I take a message?
+#Person2#: Sure. Please tell her that Andy called.
+#Person1#: Okay. I'll give her the message.
+#Person2#: Thanks.
+#Person1#: Bye.",#Person1#: I'm sorry to hear that. I'm sorry to hear that. I'm sorry to hear that. I'm sorry to hear that. I'm sorry to hear that. I'm sorry to hear that. I'm sorry to hear that. I'm sorry to hear that. I'm sorry to hear that. I'm sorry to hear that. I'm sorry to hear that. I'm sorry to hear that. I'm sorry to hear that. I'm sorry to hear that. I'm sorry to hear that. I',,,,,
+22,"#Person1#: Excuse me, I'm lost. Can you show me where I am in this map?
+#Person2#: Er, let me see. Oh, look, you're right here. Pretty close to the Olympic Park.
+#Person1#: That's great! It's not my day. I just have very bad sense of direction.
+#Person2#: Is this your first time here? Where are you going?
+#Person1#: I am supposed to go to Liu Ichang.
+#Person2#: Oh, there are many Chinese antique stores. They get paintings, too. Do you get interested in them?
+#Person1#: Yes. Yes. Can you tell me how to get there?
+#Person2#: Wow, it is quite far away from here. I'm afraid you're gonna have to take Bus No. 713.",#Person1# tells #Person2# how to get to Liu Ichang.,,,,,
+23,"#Person1#: Have you ever been invited to a Chinese feast?
+#Person2#: Sure. Beijingers are distinguished for their warmth and hospitality.
+#Person1#: As far as you could see, is dining at a Chinese table a distinct experience? To what extent does it differ from that in your homeland?
+#Person2#: To begin with, I have to use chopsticks.
+#Person1#: But you look quite proficient in using them now.
+#Person2#: Certainly. After all, I've been here for two years. It's not much uphill work for a foreigner to get used to Chinese dinner utensils. Though, I do feel hazy about how to behave appropriately at a Chinese table.
+#Person1#: Yes, table etiquette. There are a multitude of rules that foreigners might never know until they were told. Some practices even appear somewhat awkward or rude to Westerners, while they are the norm in China. Hey! Your chopsticks, old silly! You should never stab your chopsticks into the rice bowl!
+#Person2#: Anything wrong with that?
+#Person1#: Maybe you should have placed them horizontally over your bowl or plate. They resemble two incense sticks used at sacrifices for the death. It's very inauspicious, and might enrage all present.
+#Person2#: Oh, sorry! There's a long story even with a mere pair of sticks.",Have you ever been invited to a Chinese feast?,,,,,
+24,"#Person1#: Good morning, thanks for coming. Shall we begin? Why do you want to be a music teacher?
+#Person2#: Because I've been always loving music since I was young. And I hope I could have a job that suits my interest.
+#Person1#: Do you have a degree in related fields?
+#Person2#: Yes, I have a bachelor and a master degree in music and art.
+#Person1#: Oh, that's very impressive. What kind of music do you like listening to?
+#Person2#: I like many kinds of music. Sometimes I listen to the music that has fast beat and is lively, like dance music. You know, I go to a disco almost every week. Sometimes it's too loud though. And I love classical music the most. I find it very relaxing. I often listen to Mozart or Bach in the evening after a hard day at work.
+#Person1#: How do you know about classical music?
+#Person1#: Actually, I specialized in classical music for my master study. Classical music is supposed to be good for you brain. Researches suggest that it makes your brain more active. Students who listen to classical music while studying perform better. That's true. There's clear evidence that people who listen to lively music are lively people. Music can influence a person's feeling and character.
+#Person2#: Good, I am pretty satisfied with your background. Do you think students should listen to more classical music than others and why?
+#Person1#: Yes. Sometimes students can be stressful. Listening to classical music is helpful in reducing stress. That's why I listen to it in the evenings. I usually play it as background music while I'm cooking or doing other housework.
+#Person2#: Okay, I think I've known enough of you. The interview is over.
+#Person1#: Thank you for your time.
+#Person2#: Oh, by the way. I think I may want to listen to some classical music. Do you have any suggestions?
+#Person1#: You can find plenty of recording on the internet. You can search and listen to different classical music and see which interests you the most. You can also buy them very cheaply online if you like them.
+#Person2#: That's a good idea. I'll try it.",#Person2# wants to be a music teacher because #Person2# has been loving music since #Person2# was young. #Person2# has a bachelor and a master degree in music and art. #Person2# specialized in classical music for #Person1#'s master study. #Person1# specialized in classical music for #Person1#'s master study.,,,,,
+25,"#Person1#: Gross! What are you doing to yourself? 
+#Person2#: Chill! I'm just curling my eyelashes. 
+#Person1#: It looks like some kind of primitive form of torture. 
+#Person2#: You're such a wimp! You're afraid of an eyelash curler. 
+#Person1#: Well, you might pinch your eyelid! Or lose an eyeball! 
+#Person2#: It just makes my eyelashes curl upwards. ",#Person1# is just curling #Person2#'s eyelashes. #Person2# is afraid of an eyelash curler.,,,,,
+26,"#Person1#: Oh dear, my weight has gone up again.
+#Person2#: I am not surprised, you eat too much.
+#Person1#: And I suppose sitting at the desk all day at the office doesn't help.
+#Person2#: No, I wouldn't think so.
+#Person1#: I do wish I could lose weight.
+#Person2#: Well, why don't you go on a diet?
+#Person1#: I've tried diets before but they've never worked.
+#Person2#: Perhaps you should exercise more. Why don't you go to an exercise class.
+#Person1#: Yes, maybe I should.",#Person1#'s weight has gone up again. #Person2# thinks #Person1# should exercise more.,,,,,
+27,"#Person1#: Oh dear, my weight has gone up again.
+#Person2#: I am not surprised, you eat too much.
+#Person1#: And I suppose sitting at the desk all day at the office doesn't help.
+#Person2#: No, I wouldn't think so.
+#Person1#: I do wish I could lose weight.
+#Person2#: Well, why don't you go on a diet?
+#Person1#: I've tried diets before but they've never worked.
+#Person2#: Perhaps you should exercise more. Why don't you go to an exercise class.
+#Person1#: Yes, maybe I should.",#Person1#'s weight has gone up again. #Person2# suggests #Person1# go on a diet.,,,,,
+28,"#Person1#: Gross! What are you doing to yourself? 
+#Person2#: Chill! I'm just curling my eyelashes. 
+#Person1#: It looks like some kind of primitive form of torture. 
+#Person2#: You're such a wimp! You're afraid of an eyelash curler. 
+#Person1#: Well, you might pinch your eyelid! Or lose an eyeball! 
+#Person2#: It just makes my eyelashes curl upwards. ",#Person2# is curling #Person2#'s eyelashes. #Person1# thinks #Person2#'s afraid of an eyelash curler.,,,,,
+29,"#Person1#: Are you busy next Saturday?
+#Person2#: No, why?
+#Person1#: I need to get a costume for a fancy dress party, and I reply don't know what to get. Will you come shopping with me?
+#Person2#: Sure I like shopping. Who is organizing the party?
+#Person1#: One of the girls in my office.
+#Person2#: What's the occasion?
+#Person1#: There is no specie occasion. She just likes to organize parties from time to time. This time it is a country theme.
+#Person2#: That's easy, how about a cowgirl? Oh I know even better, a Canadian Mountie.
+#Person1#: Well where am I going to get that sort of costume?
+#Person2#: Leave it to me. I know exactly where to find it.
+#Person1#: Oh good.
+#Person2#: Excellent, come over at ten o'clock and we will start at the shopping center, the one around the corner from my house. They have just the shop we need.",I'm going to buy a costume for a fancy dress party on Saturday.,,,,,
+30,"#Person1#: Hey, Charlie, do you want to come to my house after school and play video games with me? I just got a cool new game. We will go pick up my dad at the airport at 6:00 but you can stay for 2 hours.
+#Person2#: Sure, Jack. I just have to finish my homework first. What's the game that you got?
+#Person1#: It's a game where you create your own character. You can choose how you look and dress and act.
+#Person2#: Interesting. I've never played something like that. It sounds really different.
+#Person1#: It is. Please be sure to come over. I can't wait to show you.",Charlie wants to come to his house after school and play video games with Jack. Jack will pick up Jack's dad at the airport at 6:00 but Jack has to finish his homework first.,,,,,
+31,"#Person1#: Are you busy next Saturday?
+#Person2#: No, why?
+#Person1#: I need to get a costume for a fancy dress party, and I reply don't know what to get. Will you come shopping with me?
+#Person2#: Sure I like shopping. Who is organizing the party?
+#Person1#: One of the girls in my office.
+#Person2#: What's the occasion?
+#Person1#: There is no specie occasion. She just likes to organize parties from time to time. This time it is a country theme.
+#Person2#: That's easy, how about a cowgirl? Oh I know even better, a Canadian Mountie.
+#Person1#: Well where am I going to get that sort of costume?
+#Person2#: Leave it to me. I know exactly where to find it.
+#Person1#: Oh good.
+#Person2#: Excellent, come over at ten o'clock and we will start at the shopping center, the one around the corner from my house. They have just the shop we need.",#Person1# wants to get a costume for a fancy dress party. #Person2# asks #Person1# to come shopping with #Person1#.,,,,,
+32,"#Person1#: Hey, Charlie, do you want to come to my house after school and play video games with me? I just got a cool new game. We will go pick up my dad at the airport at 6:00 but you can stay for 2 hours.
+#Person2#: Sure, Jack. I just have to finish my homework first. What's the game that you got?
+#Person1#: It's a game where you create your own character. You can choose how you look and dress and act.
+#Person2#: Interesting. I've never played something like that. It sounds really different.
+#Person1#: It is. Please be sure to come over. I can't wait to show you.",Charlie wants to come to his house after school and play video games with him. Jack will pick up his dad at the airport at 6:00 but Jack has to finish his homework first.,,,,,
+33,"#Person1#: Good morning, thanks for coming. Shall we begin? Why do you want to be a music teacher?
+#Person2#: Because I've been always loving music since I was young. And I hope I could have a job that suits my interest.
+#Person1#: Do you have a degree in related fields?
+#Person2#: Yes, I have a bachelor and a master degree in music and art.
+#Person1#: Oh, that's very impressive. What kind of music do you like listening to?
+#Person2#: I like many kinds of music. Sometimes I listen to the music that has fast beat and is lively, like dance music. You know, I go to a disco almost every week. Sometimes it's too loud though. And I love classical music the most. I find it very relaxing. I often listen to Mozart or Bach in the evening after a hard day at work.
+#Person1#: How do you know about classical music?
+#Person1#: Actually, I specialized in classical music for my master study. Classical music is supposed to be good for you brain. Researches suggest that it makes your brain more active. Students who listen to classical music while studying perform better. That's true. There's clear evidence that people who listen to lively music are lively people. Music can influence a person's feeling and character.
+#Person2#: Good, I am pretty satisfied with your background. Do you think students should listen to more classical music than others and why?
+#Person1#: Yes. Sometimes students can be stressful. Listening to classical music is helpful in reducing stress. That's why I listen to it in the evenings. I usually play it as background music while I'm cooking or doing other housework.
+#Person2#: Okay, I think I've known enough of you. The interview is over.
+#Person1#: Thank you for your time.
+#Person2#: Oh, by the way. I think I may want to listen to some classical music. Do you have any suggestions?
+#Person1#: You can find plenty of recording on the internet. You can search and listen to different classical music and see which interests you the most. You can also buy them very cheaply online if you like them.
+#Person2#: That's a good idea. I'll try it.",Get a degree in music and art. Get a master's degree in music and art. Listen to classical music. Listen to classical music in the evenings. Listen to classical music in the evenings. Listen to classical music in the evenings. Listen to classical music in the evenings. Listen to classical music in the evenings. Listen to classical music in the evenings. Listen to classical music in the evenings. Listen to classical music in the evenings. Listen to classical music in the evenings. Listen to classical music in the evenings. Listen to classical music in the evenings. Listen to classical,,,,,
+34,"#Person1#: You're all set now?
+#Person2#: Oh, thank you so much.
+#Person1#: Really, it was nothing.
+#Person2#: I really appreciated it.
+#Person1#: I was happy to help.
+#Person2#: It was so kind of you.
+#Person1#: Don't mention it.
+#Person2#: You're a real friend in need.",#Person1# thanks #Person2# for helping #Person2#.,,,,,
+35,"#Person1#: I am happy I started carrying the credit card that the bank gave us.
+#Person2#: Why is that, Kate? Did you use it to buy something?
+#Person1#: I surely did. On my way home I stopped at the store to buy some beef for dinner because I didn't have any cash with me.
+#Person2#: And they permitted you to pay with the card?
+#Person1#: Yes. They didn't even ask me to give the ID.
+#Person2#: You have to be careful. If you lose them and someone finds them, the bank will charge you for what you buy.
+#Person1#: How much has the bank allowed us to spend with the card?
+#Person2#: Fifteen hundred dollars. The bank encourages us to use the card, but they will also require us to pay them back.
+#Person1#: You are right, Henry. I'll remember that. But the card surely makes it easy to spend money.",Henry tells #Person1# he used the credit card to buy beef for dinner because he didn't have any cash with him. Henry thinks the card makes it easy to spend money.,,,,,
+36,"#Person1#: Hey, Charlie, do you want to come to my house after school and play video games with me? I just got a cool new game. We will go pick up my dad at the airport at 6:00 but you can stay for 2 hours.
+#Person2#: Sure, Jack. I just have to finish my homework first. What's the game that you got?
+#Person1#: It's a game where you create your own character. You can choose how you look and dress and act.
+#Person2#: Interesting. I've never played something like that. It sounds really different.
+#Person1#: It is. Please be sure to come over. I can't wait to show you.",Charlie and Jack are going to pick up their dad at the airport at 6:00. They will go to pick up their dad at the airport at 6:00.,,,,,
+37,"#Person1#: Would you please recommend some Chinese wine?
+#Person2#: Would you like to have a taste of Moutan?
+#Person1#: That's great! What comes along with Moutan?
+#Person2#: Yes, you con order some typical Chinese dishes. For example, Roast Beijing Duck.
+#Person1#: It sounds good.
+#Person2#: Yes, it is the best of our hotel.
+#Person1#: Really? Let me have a try.
+#Person2#: Thank you. Just a moment, please.",#Person2# recommends some Chinese wine to #Person1# and #Person2#.,,,,,
+38,"#Person1#: Have you ever been invited to a Chinese feast?
+#Person2#: Sure. Beijingers are distinguished for their warmth and hospitality.
+#Person1#: As far as you could see, is dining at a Chinese table a distinct experience? To what extent does it differ from that in your homeland?
+#Person2#: To begin with, I have to use chopsticks.
+#Person1#: But you look quite proficient in using them now.
+#Person2#: Certainly. After all, I've been here for two years. It's not much uphill work for a foreigner to get used to Chinese dinner utensils. Though, I do feel hazy about how to behave appropriately at a Chinese table.
+#Person1#: Yes, table etiquette. There are a multitude of rules that foreigners might never know until they were told. Some practices even appear somewhat awkward or rude to Westerners, while they are the norm in China. Hey! Your chopsticks, old silly! You should never stab your chopsticks into the rice bowl!
+#Person2#: Anything wrong with that?
+#Person1#: Maybe you should have placed them horizontally over your bowl or plate. They resemble two incense sticks used at sacrifices for the death. It's very inauspicious, and might enrage all present.
+#Person2#: Oh, sorry! There's a long story even with a mere pair of sticks.",#Person1# and #Person2# have been invited to a Chinese feast. #Person2# feels hazy about how to behave appropriately at a Chinese table.,,,,,
+39,"#Person1#: Excuse me, I'm lost. Can you show me where I am in this map?
+#Person2#: Er, let me see. Oh, look, you're right here. Pretty close to the Olympic Park.
+#Person1#: That's great! It's not my day. I just have very bad sense of direction.
+#Person2#: Is this your first time here? Where are you going?
+#Person1#: I am supposed to go to Liu Ichang.
+#Person2#: Oh, there are many Chinese antique stores. They get paintings, too. Do you get interested in them?
+#Person1#: Yes. Yes. Can you tell me how to get there?
+#Person2#: Wow, it is quite far away from here. I'm afraid you're gonna have to take Bus No. 713.",#Person1# tells #Person2# where #Person1# is in the map. #Person2# tells #Person1# how to get to Liu Ichang.,,,,,
+40,"#Person1#: I am happy I started carrying the credit card that the bank gave us.
+#Person2#: Why is that, Kate? Did you use it to buy something?
+#Person1#: I surely did. On my way home I stopped at the store to buy some beef for dinner because I didn't have any cash with me.
+#Person2#: And they permitted you to pay with the card?
+#Person1#: Yes. They didn't even ask me to give the ID.
+#Person2#: You have to be careful. If you lose them and someone finds them, the bank will charge you for what you buy.
+#Person1#: How much has the bank allowed us to spend with the card?
+#Person2#: Fifteen hundred dollars. The bank encourages us to use the card, but they will also require us to pay them back.
+#Person1#: You are right, Henry. I'll remember that. But the card surely makes it easy to spend money.",How did you use the card?,,,,,
+41,"#Person1#: Are you busy next Saturday?
+#Person2#: No, why?
+#Person1#: I need to get a costume for a fancy dress party, and I reply don't know what to get. Will you come shopping with me?
+#Person2#: Sure I like shopping. Who is organizing the party?
+#Person1#: One of the girls in my office.
+#Person2#: What's the occasion?
+#Person1#: There is no specie occasion. She just likes to organize parties from time to time. This time it is a country theme.
+#Person2#: That's easy, how about a cowgirl? Oh I know even better, a Canadian Mountie.
+#Person1#: Well where am I going to get that sort of costume?
+#Person2#: Leave it to me. I know exactly where to find it.
+#Person1#: Oh good.
+#Person2#: Excellent, come over at ten o'clock and we will start at the shopping center, the one around the corner from my house. They have just the shop we need.",#Person1# asks #Person2# to buy a costume for a fancy dress party. #Person2# wants to get a costume for a fancy dress party. #Person1# will come over at ten o'clock and start at the shopping center.,,,,,
+42,"#Person1#: Mary, why are you so tired?
+#Person2#: I go to the personnel market every day, and put a lot of energy into it.
+#Person1#: Why don't you think about applying for a job on the Internet?
+#Person2#: On the Internet? I have never tried that way.
+#Person1#: Well, it's very convenient and very popular now.
+#Person2#: So how to apply for a job on the Internet?
+#Person1#: Just get online and send your application through email to the employer.
+#Person2#: But how can I know which employer is hiring?
+#Person1#: You could place your job hunting information on the Job Wanted channel on a recruitment website.
+#Person2#: Will the employers see my information?
+#Person1#: Yes. If they think you are a fit, maybe they will contact you.
+#Person2#: Is it safe to job hunt on the Internet?
+#Person1#: If you log in some formal websites, it must be very safe.
+#Person2#: I will give it a try at once.",How do you feel about applying for a job on the Internet?,,,,,
+43,"#Person1#: I'd love to have my own farm.
+#Person2#: It would be very hard work. Are you sure?
+#Person1#: I wouldn't mind getting up early morning and the physical work would make me fit and healthy.
+#Person2#: Running a farm would be totally different to you current job.
+#Person1#: That's one reason I'd like to try it. I'd really like to get away from working 9 to 5 in an office.
+#Person2#: You'd need a lot of training before becoming a farmer. It's not something you can just walk into.
+#Person1#: My uncle owns a farm and I'Ve spent some time working with him. I love being in the countryside with farm animals and green fields.
+#Person2#: Well, I ' d certainly come and visit you. It would be great to take a working holiday on a farm. I'd love to get away from hustle and bustle of the city for a while.",I'd love to have my own farm.,,,,,
+44,"#Person1#: Excuse me.
+#Person2#: Yes?
+#Person1#: Can you tell me the way to the Peak Tram, please?
+#Person2#: Certainly. Go along Queen's Road...
+#Person1#: Along Queen's Road...
+#Person2#: Yes, and turn right at the Hilton Hotel.
+#Person1#: Right at the Hilton.
+#Person2#: Then go up Garden Road, past the Cathedral.
+#Person1#: The Cathedral?
+#Person2#: Yes. Then cross the road at the next traffic lights. The Peak Tram is straight ahead. You can't miss it.
+#Person1#: That's very kind of you. Thank you. Er... have you got a pencil?
+#Person2#: Yes. Why?
+#Person1#: Can you repeat all that? I think I'd better write it down.",#Person1# tells #Person2# the way to the Peak Tram. #Person2# tells #Person1# the way to the Peak Tram.,,,,,
+45,"#Person1#: Linda, I can't find my cellphone anywhere in this hotel room! Could you call it?
+#Person2#: OK, I'm calling it.
+#Person1#: I don't hear anything. I think the batteries dead.
+#Person2#: Oh, no? How are you going to find it? We have to leave for the wedding in 15 minutes.
+#Person1#: Well, maybe I won't take my cellphone to the wedding. Do I need it?
+#Person2#: Yes, you need it. My sister might call you to tell us how the kids are doing. Maybe it's in the car.
+#Person1#: I remember where it is. I left it in the bakery where we ate breakfast.
+#Person2#: OK, well, I need to call my sister to tell her you lost your phone. Then I'll call the bakery. If the bakery is still open, maybe we can pick it up before we go to the wedding. Please keep your phone in your pocket next time.",#Person1#: I can't find my cellphone anywhere in this hotel room. Could you call it?,,,,,
+46,"#Person1#: Have you ever been invited to a Chinese feast?
+#Person2#: Sure. Beijingers are distinguished for their warmth and hospitality.
+#Person1#: As far as you could see, is dining at a Chinese table a distinct experience? To what extent does it differ from that in your homeland?
+#Person2#: To begin with, I have to use chopsticks.
+#Person1#: But you look quite proficient in using them now.
+#Person2#: Certainly. After all, I've been here for two years. It's not much uphill work for a foreigner to get used to Chinese dinner utensils. Though, I do feel hazy about how to behave appropriately at a Chinese table.
+#Person1#: Yes, table etiquette. There are a multitude of rules that foreigners might never know until they were told. Some practices even appear somewhat awkward or rude to Westerners, while they are the norm in China. Hey! Your chopsticks, old silly! You should never stab your chopsticks into the rice bowl!
+#Person2#: Anything wrong with that?
+#Person1#: Maybe you should have placed them horizontally over your bowl or plate. They resemble two incense sticks used at sacrifices for the death. It's very inauspicious, and might enrage all present.
+#Person2#: Oh, sorry! There's a long story even with a mere pair of sticks.",#Person1# and #Person2# have been invited to a Chinese feast. #Person2# feels hazy about how to behave appropriately at a Chinese table. #Person1# feels hazy about how to behave appropriately at a Chinese table.,,,,,
+47,"#Person1#: Would you please recommend some Chinese wine?
+#Person2#: Would you like to have a taste of Moutan?
+#Person1#: That's great! What comes along with Moutan?
+#Person2#: Yes, you con order some typical Chinese dishes. For example, Roast Beijing Duck.
+#Person1#: It sounds good.
+#Person2#: Yes, it is the best of our hotel.
+#Person1#: Really? Let me have a try.
+#Person2#: Thank you. Just a moment, please.",Would you like to have a taste of Moutan?,,,,,
+48,"#Person1#: Are you busy next Saturday?
+#Person2#: No, why?
+#Person1#: I need to get a costume for a fancy dress party, and I reply don't know what to get. Will you come shopping with me?
+#Person2#: Sure I like shopping. Who is organizing the party?
+#Person1#: One of the girls in my office.
+#Person2#: What's the occasion?
+#Person1#: There is no specie occasion. She just likes to organize parties from time to time. This time it is a country theme.
+#Person2#: That's easy, how about a cowgirl? Oh I know even better, a Canadian Mountie.
+#Person1#: Well where am I going to get that sort of costume?
+#Person2#: Leave it to me. I know exactly where to find it.
+#Person1#: Oh good.
+#Person2#: Excellent, come over at ten o'clock and we will start at the shopping center, the one around the corner from my house. They have just the shop we need.",#Person1# asks #Person2# to buy a costume for a fancy dress party. #Person2# asks #Person1# to go shopping with #Person1#.,,,,,
+49,"#Person1#: I'll be checking out of the hotel in about 40 minutes.
+#Person2#: Forty minutes or 40 seconds, ma'am, it doesn't matter, I'm ready for you.
+#Person1#: Great! As you know, however, the day in New York has hardly begun.
+#Person2#: There's nothing like getting an early start, ma'am.
+#Person1#: What can I do with my baggage while I visit a few more tourist spots?
+#Person2#: You can leave your baggage in our storage space, with a deposit.
+#Person1#: Isn't my baggage enough of a deposit?
+#Person2#: I wish it was, but it isn't. They will still want a credit card.
+#Person1#: It's always something, isn't it? Let me think about this for a second.
+#Person2#: Don't forget that you have very little time, ma'am, before you have to check out.",#Person1# will be checking out of the hotel in about 40 minutes. #Person2# tells #Person1# that the day in New York has hardly begun.,,,,,
+50,"#Person1#: Excuse me.
+#Person2#: Yes?
+#Person1#: Can you tell me the way to the Peak Tram, please?
+#Person2#: Certainly. Go along Queen's Road...
+#Person1#: Along Queen's Road...
+#Person2#: Yes, and turn right at the Hilton Hotel.
+#Person1#: Right at the Hilton.
+#Person2#: Then go up Garden Road, past the Cathedral.
+#Person1#: The Cathedral?
+#Person2#: Yes. Then cross the road at the next traffic lights. The Peak Tram is straight ahead. You can't miss it.
+#Person1#: That's very kind of you. Thank you. Er... have you got a pencil?
+#Person2#: Yes. Why?
+#Person1#: Can you repeat all that? I think I'd better write it down.",#Person1# tells #Person2# the way to the Peak Tram and tells #Person2# the way to the Peak Tram.,,,,,
+51,"#Person1#: Would you please recommend some Chinese wine?
+#Person2#: Would you like to have a taste of Moutan?
+#Person1#: That's great! What comes along with Moutan?
+#Person2#: Yes, you con order some typical Chinese dishes. For example, Roast Beijing Duck.
+#Person1#: It sounds good.
+#Person2#: Yes, it is the best of our hotel.
+#Person1#: Really? Let me have a try.
+#Person2#: Thank you. Just a moment, please.",#Person1# recommends Moutan to #Person2#. #Person2# recommends it to #Person1#.,,,,,
+52,"#Person1#: Excuse me.
+#Person2#: Yes?
+#Person1#: Can you tell me the way to the Peak Tram, please?
+#Person2#: Certainly. Go along Queen's Road...
+#Person1#: Along Queen's Road...
+#Person2#: Yes, and turn right at the Hilton Hotel.
+#Person1#: Right at the Hilton.
+#Person2#: Then go up Garden Road, past the Cathedral.
+#Person1#: The Cathedral?
+#Person2#: Yes. Then cross the road at the next traffic lights. The Peak Tram is straight ahead. You can't miss it.
+#Person1#: That's very kind of you. Thank you. Er... have you got a pencil?
+#Person2#: Yes. Why?
+#Person1#: Can you repeat all that? I think I'd better write it down.",#Person1# tells #Person2# the way to the Peak Tram. #Person2# tells #Person1# the way to the Peak Tram.,,,,,
+53,"#Person1#: What did you do last weekend, Bob? Stayed at home again?
+#Person2#: No, I visited a friend, then I went to a dance party.
+#Person1#: Did you enjoy the dance?
+#Person2#: No, I didn't. There were too many people. And what about you and?
+#Person1#: I watch TV on Saturday morning and went shopping in the afternoon. I played tennis on Sunday.
+#Person2#: Ah, did you win?
+#Person1#: Yes, I did.
+#Person2#: Great. Can I have a game with you sometime this weekend?
+#Person1#: Sure.","Bob and I went to a dance party last weekend. We went to a dance party, then we went to a dance party, then we went to a dance party, then we went to a dance party, then we went to a dance party, then we went to a dance party, then we went to a dance party, then we went to a dance party, then we went to a dance party, then we went to a dance party, then we went to a dance party, then we went to a dance party, then we went to a dance party,",,,,,
+54,"#Person1#: Good morning, thanks for coming. Shall we begin? Why do you want to be a music teacher?
+#Person2#: Because I've been always loving music since I was young. And I hope I could have a job that suits my interest.
+#Person1#: Do you have a degree in related fields?
+#Person2#: Yes, I have a bachelor and a master degree in music and art.
+#Person1#: Oh, that's very impressive. What kind of music do you like listening to?
+#Person2#: I like many kinds of music. Sometimes I listen to the music that has fast beat and is lively, like dance music. You know, I go to a disco almost every week. Sometimes it's too loud though. And I love classical music the most. I find it very relaxing. I often listen to Mozart or Bach in the evening after a hard day at work.
+#Person1#: How do you know about classical music?
+#Person1#: Actually, I specialized in classical music for my master study. Classical music is supposed to be good for you brain. Researches suggest that it makes your brain more active. Students who listen to classical music while studying perform better. That's true. There's clear evidence that people who listen to lively music are lively people. Music can influence a person's feeling and character.
+#Person2#: Good, I am pretty satisfied with your background. Do you think students should listen to more classical music than others and why?
+#Person1#: Yes. Sometimes students can be stressful. Listening to classical music is helpful in reducing stress. That's why I listen to it in the evenings. I usually play it as background music while I'm cooking or doing other housework.
+#Person2#: Okay, I think I've known enough of you. The interview is over.
+#Person1#: Thank you for your time.
+#Person2#: Oh, by the way. I think I may want to listen to some classical music. Do you have any suggestions?
+#Person1#: You can find plenty of recording on the internet. You can search and listen to different classical music and see which interests you the most. You can also buy them very cheaply online if you like them.
+#Person2#: That's a good idea. I'll try it.",#Person2# wants to be a music teacher because #Person1# has a bachelor and a master degree in music and art. #Person2# likes classical music the most. #Person1# listens to classical music in the evenings.,,,,,
+55,"#Person1#: What's wrong with you, Mr. Polly?
+#Person2#: What's wrong? I want a break from this horrible job.
+#Person1#: Then, buy a bottle of soft drink.
+#Person2#: Would you like to buy a bottle for me in the shop?
+#Person1#: It's a problem, because my boss is in that shop now.
+#Person2#: Ok, I will go there myself.
+#Person1#: Sorry, Mr. Polly.
+#Person2#: It doesn't matter. Oh, God, I have only four dollars in my wallet. Is that possible for me to buy one?
+#Person1#: Have a try.",Mr. Polly wants a break from the horrible job and wants to buy a bottle of soft drink in the shop.,,,,,
+56,"#Person1#: Would you please recommend some Chinese wine?
+#Person2#: Would you like to have a taste of Moutan?
+#Person1#: That's great! What comes along with Moutan?
+#Person2#: Yes, you con order some typical Chinese dishes. For example, Roast Beijing Duck.
+#Person1#: It sounds good.
+#Person2#: Yes, it is the best of our hotel.
+#Person1#: Really? Let me have a try.
+#Person2#: Thank you. Just a moment, please.",#Person1# recommends Moutan to #Person2#.,,,,,
+57,"#Person1#: Linda, I can't find my cellphone anywhere in this hotel room! Could you call it?
+#Person2#: OK, I'm calling it.
+#Person1#: I don't hear anything. I think the batteries dead.
+#Person2#: Oh, no? How are you going to find it? We have to leave for the wedding in 15 minutes.
+#Person1#: Well, maybe I won't take my cellphone to the wedding. Do I need it?
+#Person2#: Yes, you need it. My sister might call you to tell us how the kids are doing. Maybe it's in the car.
+#Person1#: I remember where it is. I left it in the bakery where we ate breakfast.
+#Person2#: OK, well, I need to call my sister to tell her you lost your phone. Then I'll call the bakery. If the bakery is still open, maybe we can pick it up before we go to the wedding. Please keep your phone in your pocket next time.",Linda tells #Person1# she can't find her cellphone anywhere in the hotel room. #Person1# asks her sister to tell her how the kids are doing. #Person1# will call the bakery if the bakery is still open.,,,,,
+58,"#Person1#: Excuse me, I'm lost. Can you show me where I am in this map?
+#Person2#: Er, let me see. Oh, look, you're right here. Pretty close to the Olympic Park.
+#Person1#: That's great! It's not my day. I just have very bad sense of direction.
+#Person2#: Is this your first time here? Where are you going?
+#Person1#: I am supposed to go to Liu Ichang.
+#Person2#: Oh, there are many Chinese antique stores. They get paintings, too. Do you get interested in them?
+#Person1#: Yes. Yes. Can you tell me how to get there?
+#Person2#: Wow, it is quite far away from here. I'm afraid you're gonna have to take Bus No. 713.",#Person1# tells #Person2# where #Person1# is in this map. #Person2# asks #Person1# to go to Liu Ichang. #Person1# tells #Person1# how to get to Liu Ichang.,,,,,
+59,"#Person1#: Mary, why are you so tired?
+#Person2#: I go to the personnel market every day, and put a lot of energy into it.
+#Person1#: Why don't you think about applying for a job on the Internet?
+#Person2#: On the Internet? I have never tried that way.
+#Person1#: Well, it's very convenient and very popular now.
+#Person2#: So how to apply for a job on the Internet?
+#Person1#: Just get online and send your application through email to the employer.
+#Person2#: But how can I know which employer is hiring?
+#Person1#: You could place your job hunting information on the Job Wanted channel on a recruitment website.
+#Person2#: Will the employers see my information?
+#Person1#: Yes. If they think you are a fit, maybe they will contact you.
+#Person2#: Is it safe to job hunt on the Internet?
+#Person1#: If you log in some formal websites, it must be very safe.
+#Person2#: I will give it a try at once.",Mary tells #Person1# how to apply for a job on the Internet. #Person1# tells #Person2# how to apply for a job on the Internet. Mary will give it a try at once.,,,,,
+60,"#Person1#: I'd love to have my own farm.
+#Person2#: It would be very hard work. Are you sure?
+#Person1#: I wouldn't mind getting up early morning and the physical work would make me fit and healthy.
+#Person2#: Running a farm would be totally different to you current job.
+#Person1#: That's one reason I'd like to try it. I'd really like to get away from working 9 to 5 in an office.
+#Person2#: You'd need a lot of training before becoming a farmer. It's not something you can just walk into.
+#Person1#: My uncle owns a farm and I'Ve spent some time working with him. I love being in the countryside with farm animals and green fields.
+#Person2#: Well, I ' d certainly come and visit you. It would be great to take a working holiday on a farm. I'd love to get away from hustle and bustle of the city for a while.",#Person1# asks #Person2# about running a farm. #Person2# asks #Person1# to take a working holiday on a farm.,,,,,
+61,"#Person1#: I'd love to have my own farm.
+#Person2#: It would be very hard work. Are you sure?
+#Person1#: I wouldn't mind getting up early morning and the physical work would make me fit and healthy.
+#Person2#: Running a farm would be totally different to you current job.
+#Person1#: That's one reason I'd like to try it. I'd really like to get away from working 9 to 5 in an office.
+#Person2#: You'd need a lot of training before becoming a farmer. It's not something you can just walk into.
+#Person1#: My uncle owns a farm and I'Ve spent some time working with him. I love being in the countryside with farm animals and green fields.
+#Person2#: Well, I ' d certainly come and visit you. It would be great to take a working holiday on a farm. I'd love to get away from hustle and bustle of the city for a while.",#Person1# wants to have #Person1#'s own farm. #Person2# wants to get away from working 9 to 5 in an office. #Person1#'s uncle owns a farm and #Person1# loves being in the countryside with farm animals and green fields.,,,,,
+62,"#Person1#: Good morning. Please come into my office.
+#Person2#: Good morning. Thank you.
+#Person1#: I see that you have some impressive writing experience.
+#Person2#: Yes. I have written for several top newspapers in the country. I'm also in the process of writing my first novel.
+#Person1#: Wonderful. I'd like to know why you're interested in this position at our paper.",Get in touch with me.,,,,,
+63,"#Person1#: I'll be checking out of the hotel in about 40 minutes.
+#Person2#: Forty minutes or 40 seconds, ma'am, it doesn't matter, I'm ready for you.
+#Person1#: Great! As you know, however, the day in New York has hardly begun.
+#Person2#: There's nothing like getting an early start, ma'am.
+#Person1#: What can I do with my baggage while I visit a few more tourist spots?
+#Person2#: You can leave your baggage in our storage space, with a deposit.
+#Person1#: Isn't my baggage enough of a deposit?
+#Person2#: I wish it was, but it isn't. They will still want a credit card.
+#Person1#: It's always something, isn't it? Let me think about this for a second.
+#Person2#: Don't forget that you have very little time, ma'am, before you have to check out.",#Person1# will be checking out of the hotel in about 40 minutes. #Person2# thinks the day in New York has hardly begun.,,,,,
+64,"#Person1#: What did you do last weekend, Bob? Stayed at home again?
+#Person2#: No, I visited a friend, then I went to a dance party.
+#Person1#: Did you enjoy the dance?
+#Person2#: No, I didn't. There were too many people. And what about you and?
+#Person1#: I watch TV on Saturday morning and went shopping in the afternoon. I played tennis on Sunday.
+#Person2#: Ah, did you win?
+#Person1#: Yes, I did.
+#Person2#: Great. Can I have a game with you sometime this weekend?
+#Person1#: Sure.",Bob went to a dance party and watched TV on Saturday morning and went shopping in the afternoon. Bob played tennis on Sunday and has a game with #Person1#.,,,,,
+65,"#Person1#: Hey, Charlie, do you want to come to my house after school and play video games with me? I just got a cool new game. We will go pick up my dad at the airport at 6:00 but you can stay for 2 hours.
+#Person2#: Sure, Jack. I just have to finish my homework first. What's the game that you got?
+#Person1#: It's a game where you create your own character. You can choose how you look and dress and act.
+#Person2#: Interesting. I've never played something like that. It sounds really different.
+#Person1#: It is. Please be sure to come over. I can't wait to show you.",Charlie invites Jack to play video games with him after school. Jack will pick up Jack's dad at the airport at 6:00 but Jack has to finish his homework first.,,,,,
+66,"#Person1#: Mary, why are you so tired?
+#Person2#: I go to the personnel market every day, and put a lot of energy into it.
+#Person1#: Why don't you think about applying for a job on the Internet?
+#Person2#: On the Internet? I have never tried that way.
+#Person1#: Well, it's very convenient and very popular now.
+#Person2#: So how to apply for a job on the Internet?
+#Person1#: Just get online and send your application through email to the employer.
+#Person2#: But how can I know which employer is hiring?
+#Person1#: You could place your job hunting information on the Job Wanted channel on a recruitment website.
+#Person2#: Will the employers see my information?
+#Person1#: Yes. If they think you are a fit, maybe they will contact you.
+#Person2#: Is it safe to job hunt on the Internet?
+#Person1#: If you log in some formal websites, it must be very safe.
+#Person2#: I will give it a try at once.","Mary wants to apply for a job on the Internet, but #Person1# doesn't think about applying for a job on the Internet. #Person2# sends her application through email to the employer. #Person1# will give it a try at once.",,,,,
+67,"#Person1#: Tyler residence.
+#Person2#: Is this Naomi?
+#Person1#: No, this is her sister, Nancy.
+#Person2#: You sure sound like Naomi.
+#Person1#: Oh. Can I take a message?
+#Person2#: Sure. Please tell her that Andy called.
+#Person1#: Okay. I'll give her the message.
+#Person2#: Thanks.
+#Person1#: Bye.",#Person1# tells #Person2# that Naomi's sister is Naomi's sister. #Person2# tells #Person1# that Andy called #Person1#.,,,,,
+68,"#Person1#: I'd love to have my own farm.
+#Person2#: It would be very hard work. Are you sure?
+#Person1#: I wouldn't mind getting up early morning and the physical work would make me fit and healthy.
+#Person2#: Running a farm would be totally different to you current job.
+#Person1#: That's one reason I'd like to try it. I'd really like to get away from working 9 to 5 in an office.
+#Person2#: You'd need a lot of training before becoming a farmer. It's not something you can just walk into.
+#Person1#: My uncle owns a farm and I'Ve spent some time working with him. I love being in the countryside with farm animals and green fields.
+#Person2#: Well, I ' d certainly come and visit you. It would be great to take a working holiday on a farm. I'd love to get away from hustle and bustle of the city for a while.",#Person1# wants to have his own farm but #Person2# doesn't mind getting up early morning. #Person1# wants to get away from working 9 to 5 in an office. #Person2# wants to take a working holiday on a farm.,,,,,
+69,"#Person1#: Tyler residence.
+#Person2#: Is this Naomi?
+#Person1#: No, this is her sister, Nancy.
+#Person2#: You sure sound like Naomi.
+#Person1#: Oh. Can I take a message?
+#Person2#: Sure. Please tell her that Andy called.
+#Person1#: Okay. I'll give her the message.
+#Person2#: Thanks.
+#Person1#: Bye.",#Person1# tells #Person2# that Naomi's sister is Naomi's sister.,,,,,
+70,"#Person1#: What's wrong with you, Mr. Polly?
+#Person2#: What's wrong? I want a break from this horrible job.
+#Person1#: Then, buy a bottle of soft drink.
+#Person2#: Would you like to buy a bottle for me in the shop?
+#Person1#: It's a problem, because my boss is in that shop now.
+#Person2#: Ok, I will go there myself.
+#Person1#: Sorry, Mr. Polly.
+#Person2#: It doesn't matter. Oh, God, I have only four dollars in my wallet. Is that possible for me to buy one?
+#Person1#: Have a try.","What's wrong with you, Mr. Polly?",,,,,
+71,"#Person1#: I'll be checking out of the hotel in about 40 minutes.
+#Person2#: Forty minutes or 40 seconds, ma'am, it doesn't matter, I'm ready for you.
+#Person1#: Great! As you know, however, the day in New York has hardly begun.
+#Person2#: There's nothing like getting an early start, ma'am.
+#Person1#: What can I do with my baggage while I visit a few more tourist spots?
+#Person2#: You can leave your baggage in our storage space, with a deposit.
+#Person1#: Isn't my baggage enough of a deposit?
+#Person2#: I wish it was, but it isn't. They will still want a credit card.
+#Person1#: It's always something, isn't it? Let me think about this for a second.
+#Person2#: Don't forget that you have very little time, ma'am, before you have to check out.",#Person1# will check out of the hotel in about 40 minutes. #Person2# tells #Person1# #Person1# can leave #Person1#'s baggage in their storage space with a deposit. #Person1# thinks it's always something.,,,,,
+72,"#Person1#: What's wrong with you, Mr. Polly?
+#Person2#: What's wrong? I want a break from this horrible job.
+#Person1#: Then, buy a bottle of soft drink.
+#Person2#: Would you like to buy a bottle for me in the shop?
+#Person1#: It's a problem, because my boss is in that shop now.
+#Person2#: Ok, I will go there myself.
+#Person1#: Sorry, Mr. Polly.
+#Person2#: It doesn't matter. Oh, God, I have only four dollars in my wallet. Is that possible for me to buy one?
+#Person1#: Have a try.",Mr. Polly wants to buy a bottle of soft drink for Mr. Polly. Mr. Polly has only four dollars in his wallet.,,,,,
+73,"#Person1#: Oh dear, my weight has gone up again.
+#Person2#: I am not surprised, you eat too much.
+#Person1#: And I suppose sitting at the desk all day at the office doesn't help.
+#Person2#: No, I wouldn't think so.
+#Person1#: I do wish I could lose weight.
+#Person2#: Well, why don't you go on a diet?
+#Person1#: I've tried diets before but they've never worked.
+#Person2#: Perhaps you should exercise more. Why don't you go to an exercise class.
+#Person1#: Yes, maybe I should.",How do you feel about losing weight?,,,,,
+74,"#Person1#: Mary, why are you so tired?
+#Person2#: I go to the personnel market every day, and put a lot of energy into it.
+#Person1#: Why don't you think about applying for a job on the Internet?
+#Person2#: On the Internet? I have never tried that way.
+#Person1#: Well, it's very convenient and very popular now.
+#Person2#: So how to apply for a job on the Internet?
+#Person1#: Just get online and send your application through email to the employer.
+#Person2#: But how can I know which employer is hiring?
+#Person1#: You could place your job hunting information on the Job Wanted channel on a recruitment website.
+#Person2#: Will the employers see my information?
+#Person1#: Yes. If they think you are a fit, maybe they will contact you.
+#Person2#: Is it safe to job hunt on the Internet?
+#Person1#: If you log in some formal websites, it must be very safe.
+#Person2#: I will give it a try at once.","Mary wants to apply for a job on the Internet, but #Person2# doesn't think about applying for a job on the Internet.",,,,,
+75,"#Person1#: Gross! What are you doing to yourself? 
+#Person2#: Chill! I'm just curling my eyelashes. 
+#Person1#: It looks like some kind of primitive form of torture. 
+#Person2#: You're such a wimp! You're afraid of an eyelash curler. 
+#Person1#: Well, you might pinch your eyelid! Or lose an eyeball! 
+#Person2#: It just makes my eyelashes curl upwards. ",#Person2# is just curling his eyelashes. #Person1# is afraid of an eyelash curler.,,,,,
+76,"#Person1#: Who stands out in your mind as a man or woman of sound character?
+#Person2#: If I think of famous people, I think of Abraham Lincoln.
+#Person1#: He's the US president, who walked five miles just to give a lady her change, isn't he?
+#Person2#: That's the one. He also was famous for never giving up on his goals.
+#Person1#: That's right. He ran for office quite a few times before he was finally elected.
+#Person2#: And I also admire him for his courage in fighting for equal rights.
+#Person1#: He had great vision, didn't he?
+#Person2#: And humility. I would have liked to meet him personally.",Abraham Lincoln was famous for never giving up on his goals. #Person2# admires Abraham Lincoln for his courage in fighting for equal rights.,,,,,
+77,"#Person1#: Who stands out in your mind as a man or woman of sound character?
+#Person2#: If I think of famous people, I think of Abraham Lincoln.
+#Person1#: He's the US president, who walked five miles just to give a lady her change, isn't he?
+#Person2#: That's the one. He also was famous for never giving up on his goals.
+#Person1#: That's right. He ran for office quite a few times before he was finally elected.
+#Person2#: And I also admire him for his courage in fighting for equal rights.
+#Person1#: He had great vision, didn't he?
+#Person2#: And humility. I would have liked to meet him personally.",#Person2# thinks Abraham Lincoln is the US president. Abraham Lincoln was famous for never giving up on his goals. #Person2# admires Abraham Lincoln for his courage in fighting for equal rights.,,,,,
+78,"#Person1#: Good morning. Please come into my office.
+#Person2#: Good morning. Thank you.
+#Person1#: I see that you have some impressive writing experience.
+#Person2#: Yes. I have written for several top newspapers in the country. I'm also in the process of writing my first novel.
+#Person1#: Wonderful. I'd like to know why you're interested in this position at our paper.",#Person1# asks #Person2# to come into #Person2#'s office.,,,,,
+79,"#Person1#: Gross! What are you doing to yourself? 
+#Person2#: Chill! I'm just curling my eyelashes. 
+#Person1#: It looks like some kind of primitive form of torture. 
+#Person2#: You're such a wimp! You're afraid of an eyelash curler. 
+#Person1#: Well, you might pinch your eyelid! Or lose an eyeball! 
+#Person2#: It just makes my eyelashes curl upwards. ",Do you want to curl your eyelashes?,,,,,
+80,"#Person1#: Good morning. Please come into my office.
+#Person2#: Good morning. Thank you.
+#Person1#: I see that you have some impressive writing experience.
+#Person2#: Yes. I have written for several top newspapers in the country. I'm also in the process of writing my first novel.
+#Person1#: Wonderful. I'd like to know why you're interested in this position at our paper.",#Person2# tells #Person1# about #Person2#'s writing experience.,,,,,

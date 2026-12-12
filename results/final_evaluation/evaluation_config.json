@@ -1,0 +1,42 @@
+{
+  "model": "google/flan-t5-small",
+  "model_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+  "dataset": "knkarthick/dialogsum",
+  "dataset_revision": "a968e7aee0602e257935f1321a02e4287f7d5848",
+  "device": "cpu",
+  "seed": 42,
+  "batch_size": 8,
+  "input_limit": 512,
+  "generation": {
+    "max_new_tokens": 128,
+    "num_beams": 4,
+    "do_sample": false
+  },
+  "models": {
+    "Baseline": [
+      "baseline",
+      "google/flan-t5-small"
+    ],
+    "Full FT - 1000": [
+      "full_ft_1000",
+      "../checkpoints/full_ft_1000/best"
+    ],
+    "Full FT - all": [
+      "full_ft_all",
+      "../checkpoints/full_ft_all/best"
+    ],
+    "LoRA - all": [
+      "lora_all",
+      "../checkpoints/lora_all/best"
+    ]
+  },
+  "validation_selected_model": "Full FT - all",
+  "test_dialogues": 500,
+  "versions": {
+    "torch": "2.14.1+cu126",
+    "transformers": "5.26.0",
+    "datasets": "5.2.0",
+    "peft": "0.22.0",
+    "rouge-score": "0.1.2"
+  }
+}

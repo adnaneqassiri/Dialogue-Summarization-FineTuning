@@ -1,0 +1,14 @@
+{
+    "model": "google/flan-t5-small",
+    "dataset": "knkarthick/dialogsum",
+    "training_examples": 12426,
+    "validation_examples": 494,
+    "training_time_seconds": 447.1380163590002,
+    "peak_gpu_memory_gib": 1.1646223068237305,
+    "total_parameters": 77305216,
+    "trainable_parameters": 344064,
+    "best_validation_loss": 1.3597285747528076,
+    "best_checkpoint": "../checkpoints/lora_all/checkpoint-2331",
+    "saved_adapter_path": "../checkpoints/lora_all/best",
+    "device": "cuda"
+}

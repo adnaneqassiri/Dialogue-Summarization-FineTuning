@@ -1,0 +1,313 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[a4paper,left=21mm,right=21mm,top=19mm,bottom=19mm]{geometry}
+\usepackage{booktabs,tabularx,pgfplots,float}
+\usepackage{caption,titlesec}
+\usepackage[hidelinks]{hyperref}
+\pgfplotsset{compat=1.18}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlength{\intextsep}{6pt}
+\captionsetup{font=small,skip=4pt}
+\titleformat{\section}{\Large\bfseries}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{8pt}{5pt}
+\titlespacing*{\subsection}{0pt}{6pt}{3pt}
+\titlespacing*{\paragraph}{0pt}{6pt}{0.5em}
+\pagestyle{plain}
+\setlength{\tabcolsep}{6pt}
+
+% Page de garde
+\usepackage{graphicx}
+\graphicspath{{logos/}{report/logos/}}
+\newcommand{\quoted}[1]{\textquotedblleft#1\textquotedblright}
+\definecolor{primary}{RGB}{25,65,105}
+\hypersetup{
+    pdftitle={Fine-tuning FLAN-T5-small for dialogue summarization},
+    pdfauthor={Adnane Qassiri, Said Jadli, Yasser Nadi}
+}
+\begin{document}
+\hypersetup{pageanchor=false}
+\newgeometry{margin=2.5cm}
+\begin{titlepage}
+    \fontfamily{lmr}\selectfont
+    \setlength{\parskip}{3pt}
+
+    \centering
+
+    \includegraphics[width=0.8\textwidth]{logo-ensa-long.png}
+
+    \vspace{0.8cm}
+
+    {\large
+    Science des Données, Big Data
+    et Intelligence Artificielle
+    \par}
+
+    \vspace{1.5cm}
+
+    {\Large\textsc{Rapport du projet}\par}
+
+    \vspace{0.4cm}
+
+    {\large Projet 05\par}
+
+    \vspace{1.2cm}
+
+    \hrulefill \\[0.5cm]
+
+    {\Huge\bfseries\color{primary}
+    Fine-tuning FLAN-T5-small\par}
+
+    \vspace{0.4cm}
+
+    {\LARGE\bfseries
+    for dialogue summarization\par}
+
+    \vspace{0.4cm}
+
+    \hrulefill
+
+    \vspace{0.8cm}
+
+    {\large CS 351 -- Natural Language Processing \par}
+
+    \vspace{1.5cm}
+
+    \begin{minipage}[t]{0.50\textwidth}
+        \large
+        \raggedright
+
+        \textbf{Réalisé par :}\\[0.3cm]
+
+        Qassiri Adnane \\
+        Jadli Said \\
+        Nadi Yasser
+
+        \vspace{0.3cm}
+
+        \textbf{Filière :} BDIA3
+
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.40\textwidth}
+        \large
+        \raggedleft
+
+        \textbf{Encadré par :}\\[0.3cm]
+
+        Anass Belcaid
+
+    \end{minipage}
+
+    \vfill
+
+    {\large Année universitaire 2026--2027\par}
+
+\end{titlepage}
+\restoregeometry
+\setcounter{page}{1}
+\hypersetup{pageanchor=true}
+
+\section{What can the original model already do?}
+
+FLAN-T5-small is an instruction-tuned encoder--decoder with 77 million parameters \cite{flan}. Its size fits the available GPU budget, and the instruction-tuned checkpoint can respond to a summarization prompt before task-specific training. The baseline measures how this checkpoint transfers to DialogSum. All systems use the same prompt, a 512-token input limit, four-beam decoding, at most 128 new tokens, and no sampling. On the 494 validation IDs shared by all runs, the baseline scored 17.13 ROUGE-1, 5.89 ROUGE-2, and 15.01 ROUGE-L (F1, on a 0--100 scale).
+
+\noindent
+\begin{minipage}[t]{.48\linewidth}
+\small\raggedright
+\textbf{Useful baseline output (\texttt{dev\_82})}\par\smallskip
+\#Person1\#: I'd like to find a job.\\
+\#Person2\#: We have several part-time jobs available here, Would you like to look through the list?\\
+\#Person1\#: Yes, thank you. I'd like to apply for the job at the computer center.\\
+\#Person2\#: Please fill out the form.\par\smallskip
+\textbf{Reference.} \quoted{\#Person1\# wants to find a job at the computer center.}\par
+\textbf{Baseline.} \quoted{You'd like to apply for a part-time job at the computer center.}\par
+The output preserves the goal and workplace, but addresses the applicant directly and leaves the speaker implicit (ROUGE-L 58.3).
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}
+\small\raggedright
+\textbf{Baseline failure (\texttt{dev\_256})}\par\smallskip
+\#Person1\#: Hi, is this the Bread and Cheese Deli?\\
+\#Person2\#: Yes, ma'am. How may I help you?\\
+\#Person1\#: I need to place an order for a couple of sandwiches and drinks. Can you deliver?\\
+\#Person2\#: Yes, we do deliveries for orders over \$ 15, ma'am.\par\smallskip
+\textbf{Reference.} \quoted{\#Person1\# orders a delivery of sandwiches and drinks from the Bread and Cheese Deli.}\par
+\textbf{Baseline.} \quoted{Is this the Bread and Cheese Deli?}\par
+The output repeats the opening question and misses the order and delivery condition (ROUGE-L 47.6).
+\end{minipage}
+
+\section{What should the model learn from the data?}
+
+DialogSum covers everyday English conversations, including shopping, appointments, and requests \cite{dialogsum}. In the cleaned training split, dialogues averaged 131 words (median 116, range 40--985) and references averaged 23 words (median 21, range 5--153). About 99\% of the training dialogues have two speakers. This profile suits everyday exchanges and gives limited evidence about long meetings or other domains.
+
+\noindent\begin{minipage}{\linewidth}
+\small
+\textbf{Prepared training pair (\texttt{train\_6})}\par\smallskip
+\raggedright
+\textbf{Input}\\
+Summarize the following dialogue:\\
+\#Person1\#: Here we come.\\
+\#Person2\#: Thank you. What's the fare?\\
+\#Person1\#: \$ 10.\\
+\#Person2\#: How can it be?\\
+\#Person1\#: Well, the rate is two dollars for the first two kilometers and twenty cents for each additional two hundred meters.\\
+\#Person2\#: I see. Thanks for your drive.\\
+Summary:\par\smallskip
+\textbf{Target}\quad \#Person1\# tells \#Person2\# the fare of taking a taxi.
+\end{minipage}
+
+The target is faithful at the topic level. It leaves out both the fare and its explanation, so a model can match the reference while losing useful specifics. We cap the prompt at 512 tokens and the target at 128. In the seeded 1,000-pair subset, 19 inputs and one target exceed those limits. Truncating a dialogue can hide a late decision or correction.
+
+\textbf{Splits and overlap.}
+We kept the 500 official test IDs with three references each. We prioritized test over validation and validation over training when removing cross-split matches after lowercasing and collapsing whitespace. This kept 12,426 out of 12,460 training rows and 494 out of 500 validation rows, with zero remaining cross-split exact matches by that rule. Repeated wording within a split remained (499 normalized texts for 500 test IDs).
+
+A follow-up audit removed speaker tags, lowercased the dialogues, extracted word tokens, and compared sets of consecutive five-word sequences. Jaccard similarity of at least 0.80 flagged 70 train--validation pairs, two train--test pairs, and five validation--test pairs. The runs retain these pairs. Section~\ref{sec:test} checks the test ranking without the seven flagged test IDs. The audit checks lexical overlap and leaves paraphrase-level and original model-training overlaps uncertain.
+
+\clearpage
+\section{Does fine-tuning improve the summaries?}
+
+We started each full run from FLAN-T5-small. The seeded 1,000- and 5,000-example subsets are nested within the 12,426-example set. All adapted runs used three epochs, AdamW with a linear schedule, a learning rate of $5\times10^{-5}$, a per-device batch size of four, four gradient accumulation steps, BF16 training, and seed 42. We evaluated after each epoch and kept the checkpoint with lowest validation loss. For the final evaluation we selected full-data fine-tuning by validation ROUGE-1. All recorded validation losses continued to fall through epoch three (Figure~\ref{fig:loss}). A sustained plateau or rise would be evidence to stop extending training.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+System & Training rows & ROUGE-1 & ROUGE-2 & ROUGE-L \\
+\midrule
+Baseline        & 0      & 17.13 & 5.89  & 15.01 \\
+Full FT, 1,000  & 1,000  & 39.99 & 15.86 & 32.83 \\
+Full FT, 5,000  & 5,000  & 42.16 & 17.07 & 34.32 \\
+Full FT, all    & 12,426 & \textbf{43.24} & \textbf{17.91} & \textbf{35.01} \\
+LoRA, all       & 12,426 & 38.99 & 15.21 & 32.21 \\
+\bottomrule
+\end{tabular}
+\caption{ROUGE F1 (\%) on the same 494 validation IDs. The 5,000-row run contributes validation results.}
+\label{tab:validation}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\pgfplotsset{loss plot/.style={
+    width=.46\textwidth,height=3.6cm,
+    xlabel=Epoch,xtick={1,2,3},grid=major,
+    tick label style={font=\small},label style={font=\small}
+}}
+\begin{tikzpicture}
+\begin{axis}[loss plot,ylabel=Training loss]
+\addplot+[blue!70!black,mark=square*] coordinates {(1,6.5870) (2,5.9122) (3,5.7923)};
+\addplot+[teal!70!black,mark=triangle*] coordinates {(1,6.1224) (2,5.6753) (3,5.5475)};
+\addplot+[red!75!black,mark=*] coordinates {(1,5.8457) (2,5.4258) (3,5.2919)};
+\addplot+[orange!85!black,mark=diamond*] coordinates {(1,6.9138) (2,6.2324) (3,6.1541)};
+\end{axis}
+\end{tikzpicture}\hfill
+\begin{tikzpicture}
+\begin{axis}[loss plot,ylabel=Validation loss]
+\addplot+[blue!70!black,mark=square*] coordinates {(1,1.3734) (2,1.3536) (3,1.3461)};
+\addplot+[teal!70!black,mark=triangle*] coordinates {(1,1.2932) (2,1.2658) (3,1.2576)};
+\addplot+[red!75!black,mark=*] coordinates {(1,1.2359) (2,1.2084) (3,1.2024)};
+\addplot+[orange!85!black,mark=diamond*] coordinates {(1,1.3862) (2,1.3644) (3,1.3597)};
+\end{axis}
+\end{tikzpicture}
+\caption{Recorded training and validation losses. Full fine-tuning uses square (1,000 rows), triangle (5,000), and circle (all). The diamond denotes full-data LoRA.}
+\label{fig:loss}
+\end{figure}
+
+Validation ROUGE-L increased from 32.83 to 34.32 to 35.01 as the training set grew. At a fixed epoch count, the larger runs also received more optimizer updates. The experiment compares these training budgets with one seed each. Section~\ref{sec:test} compares summaries of the same test dialogues and shows both improvements and regressions.
+
+\section{Can similar improvements be achieved with fewer resources?}
+
+Full fine-tuning updated 76,961,152 parameters. LoRA froze the base and trained rank-8 updates to the query and value projections ($\alpha=16$, dropout 0.05), or 344,064 parameters (0.45\% of the base size) \cite{lora}. The full-data runs used the same data order, schedule, and decoding. Setup notebook~01 records an NVIDIA GeForce RTX 4060 Laptop GPU. The per-run training logs record CUDA and BF16, with no GPU model field.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Full-data method & Trainable & Time (s) & Peak (GiB) & Weights (MB) & Test ROUGE-L \\
+\midrule
+Full fine-tuning & 76,961,152 & 505.9 & 2.22 & 307.87 & 32.39 \\
+LoRA             & 344,064    & 447.1 & 1.16 & 1.39   & 29.82 \\
+\bottomrule
+\end{tabular}
+\caption{Measured training wall time, peak allocated GPU memory, saved tensor size (decimal MB), and held-out ROUGE-L (\%).}
+\label{tab:cost}
+\end{table}
+
+LoRA used 47\% less peak allocated memory and ran 12\% faster in these runs, with a 2.57-point test ROUGE-L trade-off. Its 1.39~MB file contains adapter weights and requires the original base checkpoint. The timing covers the trainer call, including evaluation and checkpoint saves during training. For a tight training memory or storage budget, LoRA preserves most of the measured improvement over the baseline.
+
+\clearpage
+\section{Are the resulting summaries genuinely better?}
+\label{sec:test}
+
+We generated one summary per test ID on CPU, averaged stemmed ROUGE F1 against its three references, and then averaged over IDs \cite{rouge}. ROUGE-1 and ROUGE-2 quantify unigram and bigram overlap, while ROUGE-L rewards a shared subsequence. These measures can reward the words of a claim that reverses a decision or assigns it to the wrong speaker. Validation uses one reference per ID.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+System & ROUGE-1 & ROUGE-2 & ROUGE-L & Repeated outputs \\
+\midrule
+Baseline       & 17.19 & 5.47  & 14.90 & 72 \\
+Full FT, 1,000 & 37.07 & 13.16 & 30.09 & 12 \\
+Full FT, all   & \textbf{40.25} & \textbf{15.04} & \textbf{32.39} & 5 \\
+LoRA, all      & 36.82 & 12.89 & 29.82 & 17 \\
+\bottomrule
+\end{tabular}
+\caption{Test ROUGE F1 (\%) over 500 IDs. Repeated outputs contain an identical sentence at least three times, ignoring case.}
+\label{tab:test}
+\end{table}
+
+Full-data fine-tuning gained 17.49 ROUGE-L points over the baseline and 2.30 over the 1,000-example run. It beat the baseline on 461 of 500 IDs and the smaller run on 282, with 24 ties against the smaller run. Excluding the seven test IDs flagged for near-duplicate overlap preserved the model ranking.\footnote{The flagged test ID suffixes are 121, 170, 245, 261, 363, 410, and 436.} On the remaining 493 IDs, ROUGE-L was 14.90, 30.02, 32.33, and 29.73 in Table~\ref{tab:test} order. Related training and validation examples may still affect model selection.
+
+\paragraph{Matched outputs.}
+In \texttt{test\_173}, \#Person2\# orders lemonade, wings, and ribs. The baseline says, \quoted{I'm going to order the baby-back ribs.} Full-data fine-tuning says, \quoted{\#Person2\# orders a glass of lemonade, barbeque wings, and baby-back ribs.} Its higher ROUGE-L (76.5 vs.\ 31.2) agrees with the improved coverage and attribution. The 1,000-example run begins, \quoted{\#Person1\# asks \#Person2\# to order the rest of \#Person2\#'s food.} It omits all three items, a regression from the baseline on this case (22.4).
+
+In \texttt{test\_7}, a guest disputes a laundry charge and the clerk promises to correct it. The baseline produces \quoted{You're welcome. Goodbye.} Full-data fine-tuning identifies the disputed charge and omits the resolution. LoRA ends, \quoted{\#Person1\# will correct the bill.} Here the cheaper method preserves the outcome.
+
+\paragraph{Where ROUGE and inspection disagree.}
+In \texttt{test\_225}, the guest asks the concierge to book a table. The 1,000-example model says, \quoted{\#Person2\# asks \#Person2\# to reserve a table.} (65.0 ROUGE-L). Full-data fine-tuning says \quoted{\#Person2\# asks \#Person1\# to reserve a table.} (63.1), reversing the roles. Both retain the booking language while giving the wrong attribution. In \texttt{test\_360}, the baseline says, \quoted{\#Person1\#: I'm a fan of baseball, but I'm not a fan of baseball.} (26.7). The 1,000-example model accurately reports the home run and score change (9.0), while the three references emphasize the fans and venue. In \texttt{test\_324}, the caller settles on a thin-crust seafood pizza, but all three adapted systems keep an earlier or rejected option. These cases show failures on speaker roles, shifts in salience, and corrections.
+
+\paragraph{Long inputs.}
+For all four systems, mean ROUGE-L was lower on the 13 test prompts that exceeded 512 tokens. Full-data fine-tuning scored 24.74 on those prompts and 32.59 on the other 487. The difference combines truncation with the difficulty of the longer dialogues.
+
+\clearpage
+\subsection*{Human evaluation and conclusion}
+The blind worksheet has four outputs for each of 20 seeded test dialogues in randomized order with a separate model key. Reviewers score the four criteria against the dialogue and record evidence in the notes. Use 2 or 4 for intermediate judgments. All 80 outputs await review. The examples on the previous page provide case-level judgments, with aggregate human scores and their association with ROUGE still pending.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\linewidth}{@{}l*{3}{>{\raggedright\arraybackslash}X}@{}}
+\toprule
+Criterion & 1 & 3 & 5 \\
+\midrule
+Factual consistency & Main claims contradicted or invented & Material error in a mixed summary & All claims supported \\
+Coverage & Main point missing & Main point present, important detail missing & Essential events and decisions retained \\
+Speaker attribution & Main action assigned to the wrong speaker & Some role unclear or incorrect & Relevant roles preserved \\
+Conciseness & Mostly irrelevant or repetitive & Some avoidable detail or repetition & Focused and concise \\
+\bottomrule
+\end{tabularx}
+\caption{Anchors for the blind human review.}
+\end{table}
+
+\paragraph{Conclusion.}
+Full-data fine-tuning is the model to retain for DialogSum quality. Its improvement is consistent across the automatic measures, and it produced more complete summaries in several inspected cases. LoRA is the lower-memory alternative. Speaker and decision errors persist. Independent ratings, multiple seeds, and evaluation on additional domains would test how far these gains generalize.
+
+\subsection*{Reproduction}
+
+The README documents the Python 3.11 environment, package versions, and checkpoint setup. Run notebooks from \path{notebooks/}. Notebook~02 scores the baseline, notebook~03 runs all three full fine-tuning experiments, and notebook~04 trains LoRA. The training notebooks can reuse saved runs. Set \path{DIALOGSUM_RUN_DIR} to an empty directory for retraining and evaluation. The per-run results hold configurations, histories, and split IDs.
+
+Notebook~05 loads the retained model from \path{checkpoints/full_ft_all/best}, attaches the saved LoRA adapter to FLAN-T5-small, and reruns the test comparison and overlap audit. The notebooks pin the model and dataset to the revisions recorded for the CPU test run in \path{results/final_evaluation/evaluation_config.json}. The archived training logs did not record exact Hub revisions for the original runs.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{flan} H. W. Chung et al. \emph{Scaling Instruction-Finetuned Language Models}. JMLR, 2024. \url{https://www.jmlr.org/papers/v25/23-0870.html}
+\bibitem{dialogsum} Y. Chen et al. \emph{DialogSum}. Findings of ACL, 2021. \url{https://aclanthology.org/2021.findings-acl.449/}
+\bibitem{lora} E. J. Hu et al. \emph{LoRA: Low-Rank Adaptation of Large Language Models}. 2021. \url{https://arxiv.org/abs/2106.09685}
+\bibitem{rouge} C.-Y. Lin. \emph{ROUGE: A Package for Automatic Evaluation of Summaries}. 2004. \url{https://aclanthology.org/W04-1013/}
+\end{thebibliography}
+\end{document}

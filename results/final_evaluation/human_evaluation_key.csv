@@ -1,0 +1,81 @@
+review_id,model,dialogue_id
+1,Full FT - 1000,test_361
+2,Baseline,test_9
+3,Full FT - 1000,test_68
+4,Full FT - 1000,test_371
+5,Baseline,test_450
+6,Full FT - 1000,test_194
+7,Baseline,test_361
+8,LoRA - all,test_361
+9,Baseline,test_84
+10,Baseline,test_374
+11,Full FT - all,test_316
+12,Full FT - 1000,test_377
+13,LoRA - all,test_155
+14,Full FT - 1000,test_394
+15,LoRA - all,test_194
+16,Full FT - all,test_104
+17,LoRA - all,test_377
+18,LoRA - all,test_30
+19,Full FT - all,test_394
+20,Full FT - all,test_9
+21,Baseline,test_316
+22,LoRA - all,test_84
+23,Baseline,test_104
+24,Full FT - all,test_155
+25,Full FT - 1000,test_388
+26,LoRA - all,test_68
+27,Full FT - all,test_68
+28,Full FT - all,test_388
+29,Baseline,test_406
+30,Full FT - 1000,test_495
+31,Full FT - all,test_406
+32,LoRA - all,test_495
+33,Baseline,test_155
+34,Full FT - all,test_361
+35,Full FT - all,test_377
+36,Baseline,test_495
+37,LoRA - all,test_124
+38,Full FT - 1000,test_104
+39,Full FT - all,test_84
+40,Baseline,test_377
+41,LoRA - all,test_406
+42,Baseline,test_73
+43,Baseline,test_408
+44,Full FT - 1000,test_450
+45,Baseline,test_194
+46,LoRA - all,test_104
+47,Baseline,test_124
+48,Full FT - 1000,test_406
+49,LoRA - all,test_374
+50,Full FT - all,test_450
+51,Full FT - all,test_124
+52,LoRA - all,test_450
+53,Baseline,test_394
+54,Full FT - 1000,test_155
+55,Full FT - all,test_30
+56,Full FT - 1000,test_124
+57,Full FT - all,test_194
+58,Full FT - 1000,test_84
+59,Full FT - all,test_73
+60,LoRA - all,test_408
+61,Full FT - all,test_408
+62,Baseline,test_371
+63,Full FT - 1000,test_374
+64,LoRA - all,test_394
+65,Full FT - all,test_495
+66,LoRA - all,test_73
+67,LoRA - all,test_316
+68,Full FT - 1000,test_408
+69,Full FT - 1000,test_316
+70,Baseline,test_30
+71,Full FT - all,test_374
+72,Full FT - 1000,test_30
+73,Baseline,test_68
+74,Full FT - 1000,test_73
+75,LoRA - all,test_388
+76,Full FT - 1000,test_9
+77,LoRA - all,test_9
+78,LoRA - all,test_371
+79,Baseline,test_388
+80,Full FT - all,test_371

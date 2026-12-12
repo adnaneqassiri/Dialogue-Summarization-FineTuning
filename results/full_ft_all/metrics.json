@@ -1,0 +1,17 @@
+{
+    "model": "google/flan-t5-small",
+    "dataset": "knkarthick/dialogsum",
+    "training_examples": 12426,
+    "validation_examples": 494,
+    "training_time_seconds": 505.91281043600065,
+    "peak_gpu_memory_gib": 2.2156171798706055,
+    "total_parameters": 76961152,
+    "trainable_parameters": 76961152,
+    "best_validation_loss": 1.202397346496582,
+    "best_checkpoint": "../checkpoints/full_ft_all/checkpoint-2331",
+    "saved_model_path": "../checkpoints/full_ft_all/best",
+    "model_revision": null,
+    "device": "cuda",
+    "torch_version": "2.14.1+cu126",
+    "transformers_version": "5.26.0"
+}

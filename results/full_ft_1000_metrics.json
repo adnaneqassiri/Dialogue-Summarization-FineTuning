@@ -1,0 +1,8 @@
+{
+    "training_examples": 1000,
+    "training_time_seconds": 55.709563291999984,
+    "peak_gpu_memory_gb": 2.2186875343322754,
+    "total_parameters": 76961152,
+    "trainable_parameters": 76961152,
+    "best_checkpoint": "../checkpoints/full_ft_1000/checkpoint-189"
+}
